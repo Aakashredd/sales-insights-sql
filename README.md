@@ -1,5 +1,4 @@
 # Sale Insights Data Analysis using SQL and Tableau
-**Author: Hang Vo Thuy Nguyen**
 <h2 style='color:blue'>Table of Contents  📋 </h2>
 
 ### 🚀 [1. Setting up and database structure](#1-setting-up-and-database-structure)
